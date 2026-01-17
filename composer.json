@@ -1,0 +1,25 @@
+{
+    "name": "imaginitiate/social-casino",
+    "description": "IMAGINITIATE - Free Social Casino Entertainment Platform",
+    "type": "project",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "IMAGINITIATE VENTURES PRIVATE LIMITED",
+            "email": "support@imaginitiate.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "start": "php -S localhost:8000",
+        "serve": "php -S 0.0.0.0:8000"
+    }
+}
